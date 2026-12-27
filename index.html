@@ -1435,7 +1435,7 @@ async function loadFlights(type, timestamp, force = false) {
 
     row.innerHTML = `
       <td class="fn">
-        ${isDeparture ? '' : `<button type="button" class="ff-star" aria-pressed="false" title="Track this flight" aria-label="Track ${escapeHtml(number)}">☆</button>`}
+      
         ${logoImg(number)}${escapeHtml(number)}
       </td>
       <td class="reg">${escapeHtml(registration)}</td>
