@@ -127,12 +127,12 @@ input:focus-visible {
   min-width:0;
 }
 
-.brand-mark {
-  width:19px;
-  height:19px;
+.brand-logo {
+  height:20px;
+  width:auto;
+  max-width:48px;
   flex:none;
-  background:linear-gradient(135deg,var(--accent) 52%,var(--accent2) 52%);
-  clip-path:polygon(0 100%,100% 100%,100% 20%,40% 0,0 30%);
+  object-fit:contain;
 }
 
 .brand-title {
@@ -825,7 +825,7 @@ td.eta {
 
   <header class="topbar">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true"></span>
+      <img class="brand-logo" src="https://cdn.flightradar24.com/assets/airlines/logotypes/402.png" alt="Air India Express">
       <span>
         <span class="brand-title">AIX SEC OPS</span>
         <span class="brand-sub">COCHIN · COK</span>
