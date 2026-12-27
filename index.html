@@ -1218,7 +1218,10 @@ function getLogo(flightNumber) {
   if (code === 'AK' || code === 'FD') {
     return 'https://cdn.flightradar24.com/assets/airlines/logotypes/25.png';
   }
-
+// Air India Express — clean FR24 asset
+  if (code === 'IX') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/402.png';
+  }
   // Kiwi.com airline logo CDN — small, reliable, covers almost every IATA code
   return `https://images.kiwi.com/airlines/64/${code}.png`;
 }
