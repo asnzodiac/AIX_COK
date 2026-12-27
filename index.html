@@ -1222,6 +1222,10 @@ function getLogo(flightNumber) {
   if (code === 'IX') {
     return 'https://cdn.flightradar24.com/assets/airlines/logotypes/402.png';
   }
+  // Air Arabia — clean FR24 asset
+  if (code === 'G9' || code === '3L') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/417.png';
+  }
   // Kiwi.com airline logo CDN — small, reliable, covers almost every IATA code
   return `https://images.kiwi.com/airlines/64/${code}.png`;
 }
