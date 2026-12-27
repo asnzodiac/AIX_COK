@@ -1246,7 +1246,10 @@ function getLogo(flightNumber) {
   if (code === 'WY') {
     return 'https://cdn.flightradar24.com/assets/airlines/logotypes/574.png';
   }
-  
+  // Flydubai — clean FR24 asset
+  if (code === 'FZ') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/647.png';
+  }
   // Kiwi.com airline logo CDN — small, reliable, covers almost every IATA code
   return `https://images.kiwi.com/airlines/64/${code}.png`;
 }
