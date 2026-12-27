@@ -1226,6 +1226,22 @@ function getLogo(flightNumber) {
   if (code === 'G9' || code === '3L') {
     return 'https://cdn.flightradar24.com/assets/airlines/logotypes/417.png';
   }
+  // Batik — clean FR24 asset
+  if (code === 'OD') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/985.png';
+  }
+// Qatar — clean FR24 asset
+  if (code === 'QR') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/64.png';
+  }
+// Etihad — clean FR24 asset
+  if (code === 'EY') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/93.png';
+  }
+// Jazeera — clean FR24 asset
+  if (code === 'J9') {
+    return 'https://cdn.flightradar24.com/assets/airlines/logotypes/538.png';
+  }
   // Kiwi.com airline logo CDN — small, reliable, covers almost every IATA code
   return `https://images.kiwi.com/airlines/64/${code}.png`;
 }
