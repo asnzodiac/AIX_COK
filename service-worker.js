@@ -1,10 +1,9 @@
-const CACHE_NAME = "aix-cok-cache-v5";
+const CACHE_NAME = "aix-cok-cache-v6";
 const urlsToCache = [
   "./",
   "./index.html",
   "./map.html",
   "./manifest.json",
-  "./flight-follow.js",
   "./icon-192.png",
   "./icon-512.png"
 ];
